@@ -1,0 +1,51 @@
+herdr-glass-plus, a layout for the Herdr app
+Copyright (c) 2026 davidtobonm
+
+herdr-glass-plus's own work is under the MIT License (LICENSE): mods/glass-board,
+mods/glass-agent-head, mods/glass-editor, mods/glass-plus-usage, mods/usage-dashboard,
+the sync script and the documents.
+
+Parts derived from Herdr Glass (https://github.com/noah4520/herdr-glass), Copyright (c)
+2026 Noah Chen, MIT License (licenses/herdr-glass-MIT.txt), which in turn are derived
+from the Herdr app (https://github.com/herdrdev/herdr-app), Apache License 2.0
+(licenses/Herdr-Apache-2.0.txt):
+
+- layouts/herdr-glass-plus.json, cloned from Herdr Glass's `herdr-glass` layout (0.1.1,
+  itself from Herdr's `main` layout 0.1.18): adds the Board, Files and Usage tabs, the
+  editor pane and the usage panel, and uses glass-plus-sidebar for the lists.
+- mods/glass-plus-tabs, cloned from `herdr-glass-tabs` (from Herdr's `tabs` 0.1.18):
+  Board, Files, Changes and Usage buttons.
+- mods/glass-agent-head draws its header like `herdr-glass-pane` (from Herdr's `pane`).
+
+Parts derived from the Herdr app (https://github.com/herdrdev/herdr-app, defaults/),
+Apache License 2.0 (licenses/Herdr-Apache-2.0.txt):
+
+- mods/glass-files, cloned from `files` (0.1.18): git status shown only as the color of
+  each name, a filter, arrow keys, a right-click menu, and files open in glass-editor.
+
+Parts from Herdr Mods (https://github.com/munza/herdr-mods), Copyright 2026 Tawsif Aqib,
+Apache License 2.0 (licenses/Herdr-Apache-2.0.txt):
+
+- mods/glass-plus-sidebar is an unmodified copy of Better Sidebar 3.10.0, which adapts
+  code and icons from Herdr's shipped `spaces` and `agents` mods.
+
+Design inspiration, no code copied:
+
+- mods/usage-dashboard is modeled on Agent Usage from Herdr Power Tools
+  (https://github.com/stefanoginella/herdr-powertools, Apache-2.0, Stefano Ginella): the
+  headline, the week strips, the limit forecast, burning now and earlier weeks; and on
+  herdr-insights from coding-agent-toolkit
+  (https://github.com/GaganSD/coding-agent-toolkit, MIT): the filters, the models chart
+  with its ranking and logos, and the year calendar.
+
+Icons:
+
+- Glyphs in mods/glass-files, mods/glass-plus-sidebar and other mods are from Lucide
+  (https://lucide.dev), ISC License (licenses/Lucide-ISC.txt), most as shipped with
+  Herdr's mods.
+- The agent logos in mods/usage-dashboard (logo-*.svg) are redrawn from the agent icons
+  bundled with the Herdr app, which come from LobeHub icons (MIT,
+  licenses/LobeHub-MIT.txt) and the agents' own marks. Brands are their owners'
+  trademarks.
+
+herdr-glass-plus is a community layout, not affiliated with or endorsed by Herdr.

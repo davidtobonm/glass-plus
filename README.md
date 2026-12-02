@@ -1,6 +1,6 @@
 # herdr-glass-plus
 
-A personal Herdr layout built on top of [herdr-glass](https://herdr.dev/layouts): the glass look plus an agent board, a file explorer with an editor, and a usage panel with a full usage dashboard.
+A personal Herdr layout built on top of [Herdr Glass](https://github.com/noah4520/herdr-glass): the glass look plus an agent board, a file explorer with an editor, and a usage panel with a full usage dashboard.
 
 The repo is laid out like the Herdr home (`~/.config/herdr-app`), which is how Herdr layouts and mods are shared:
 
@@ -14,7 +14,7 @@ scripts/sync.sh                 copies the repo into the Herdr home
 
 | Mod | What it is |
 | --- | --- |
-| `glass-plus-sidebar` | Spaces and agents lists (clone of better-sidebar); the Agents section folds to its heading |
+| `glass-plus-sidebar` | Spaces and agents lists (copy of [Better Sidebar](https://github.com/munza/herdr-mods)); the Agents section folds to its heading |
 | `glass-plus-tabs` | Tab bar with Board, Files, Changes and Usage buttons |
 | `glass-plus-usage` | Agent Usage panel: subscription limits, refreshed on the clock's 5-minute marks |
 | `usage-dashboard` | Usage dialog ("Details"): limits, earlier weeks, models, agent types, projects, calendar |
@@ -23,7 +23,7 @@ scripts/sync.sh                 copies the repo into the Herdr home
 | `glass-files` | File explorer |
 | `glass-editor` | File editor pane opened from the explorer |
 
-It also uses mods it doesn't own: `herdr-glass-chrome` and `herdr-glass-status` (from herdr-glass, install that first) and Herdr's shipped `changes` and `pane`.
+It also uses mods it doesn't own: `herdr-glass-chrome` and `herdr-glass-status` (from [Herdr Glass](https://github.com/noah4520/herdr-glass), install that first) and Herdr's shipped `changes` and `pane`.
 
 `usage-dashboard/limits.js` is a copy of `glass-plus-usage/data.js`: keep them in sync.
 
@@ -40,3 +40,15 @@ scripts/sync.sh pull     # bring back an edit someone made directly in Herdr
 Herdr reloads a mod as soon as its files change. A broken save keeps the old version running, so the push checks every changed mod and fails if `herdr-app status` reports errors.
 
 New mod folders: write `mod.json` before `main.js`, or Herdr docks the new mod into the layout.
+
+## Credits
+
+- [Herdr Glass](https://github.com/noah4520/herdr-glass) by Noah Chen: the layout, the tab bar and the look this all builds on.
+- [Herdr Mods](https://github.com/munza/herdr-mods) by Tawsif Aqib: Better Sidebar, used as is for the spaces and agents lists.
+- [Herdr Power Tools](https://github.com/stefanoginella/herdr-powertools) by Stefano Ginella: its Agent Usage inspired the dashboard's headline, week strips, forecast and earlier weeks.
+- [herdr-insights](https://github.com/GaganSD/coding-agent-toolkit/tree/main/herdr-insights) from coding-agent-toolkit: inspired the dashboard's filters, models chart and year calendar.
+- [Herdr](https://herdr.dev): the shipped `files` mod behind the explorer, and the agent icons the dashboard's logos are drawn from.
+
+## License
+
+herdr-glass-plus's own work is [MIT](LICENSE). The layout and the cloned mods are derived from Herdr Glass ([MIT](licenses/herdr-glass-MIT.txt)), Herdr Mods and the [Herdr app](https://github.com/herdrdev/herdr-app) ([Apache-2.0](licenses/Herdr-Apache-2.0.txt)); [NOTICE](NOTICE) lists them and what was changed. Icons are from [Lucide](https://lucide.dev) ([ISC](licenses/Lucide-ISC.txt)) and LobeHub ([MIT](licenses/LobeHub-MIT.txt)). herdr-glass-plus is a community layout, not affiliated with or endorsed by Herdr.
