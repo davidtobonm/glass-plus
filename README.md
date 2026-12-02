@@ -2,6 +2,14 @@
 
 A personal Herdr layout built on top of [Herdr Glass](https://github.com/noah4520/herdr-glass): the glass look plus an agent board, a file explorer with an editor, and a usage panel with a full usage dashboard.
 
+![herdr-glass-plus](preview.png)
+
+| Usage dashboard | Files |
+| --- | --- |
+| ![Usage dashboard](docs/usage-dashboard.png) | ![Files](docs/files.png) |
+
+The screenshots use made-up projects, agents and usage. [RECIPE.md](RECIPE.md) describes the whole layout, enough to build it from scratch.
+
 The repo is laid out like the Herdr home (`~/.config/herdr-app`), which is how Herdr layouts and mods are shared:
 
 ```
