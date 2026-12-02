@@ -16,6 +16,7 @@ The repo is laid out like the Herdr home (`~/.config/herdr-app`), which is how H
 layouts/herdr-glass-plus.json   the layout
 mods/<name>/                    the mods this layout owns
 scripts/sync.sh                 copies the repo into the Herdr home
+scripts/demo/                   screenshots with made-up data
 ```
 
 ## Mods
@@ -48,6 +49,14 @@ scripts/sync.sh pull     # bring back an edit someone made directly in Herdr
 Herdr reloads a mod as soon as its files change. A broken save keeps the old version running, so the push checks every changed mod and fails if `herdr-app status` reports errors.
 
 New mod folders: write `mod.json` before `main.js`, or Herdr docks the new mod into the layout.
+
+### Screenshots
+
+```bash
+scripts/demo/run.sh          # retake preview.png and docs/*.png with made-up data
+```
+
+It opens a second Herdr window with its own home and terminal core, so none of your spaces, terminals or usage history show up. It fills that window with mock projects, stand-in agents that report each status, and four months of generated usage. It then takes the screenshots and closes the window. `start`, `shoot` and `stop` run one step at a time, if you want to look at the window yourself first. Look at the pictures before committing them.
 
 ## Credits
 
