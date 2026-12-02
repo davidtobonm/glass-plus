@@ -1,0 +1,484 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T14:51:08Z",
+  "title": "Design System: herdr-glass-plus",
+  "extensions": {
+    "colorMeta": {
+      "accent-lime": {
+        "role": "primary",
+        "displayName": "Soft Lime",
+        "canonical": "#a7e085",
+        "tonalRamp": [
+          "#233419",
+          "#36661a",
+          "#4c8e24",
+          "#62b72e",
+          "#84d454",
+          "#a7e085",
+          "#caecb6",
+          "#eef5ea"
+        ]
+      },
+      "done-sage": {
+        "role": "secondary",
+        "displayName": "Done Sage",
+        "canonical": "#8cc27d",
+        "tonalRamp": [
+          "#222f1e",
+          "#335729",
+          "#477939",
+          "#5b9c49",
+          "#7ebb6d",
+          "#a3ce97",
+          "#c8e2c1",
+          "#eef3ec"
+        ]
+      },
+      "avatar-teal": {
+        "role": "tertiary",
+        "displayName": "Avatar Teal",
+        "canonical": "#22a99a",
+        "tonalRamp": [
+          "#173632",
+          "#156a61",
+          "#1e9587",
+          "#26bfae",
+          "#4ddbcb",
+          "#80e5da",
+          "#b3f0e9",
+          "#eaf6f4"
+        ]
+      },
+      "avatar-orange": {
+        "role": "tertiary",
+        "displayName": "Avatar Orange",
+        "canonical": "#e3814f",
+        "tonalRamp": [
+          "#372116",
+          "#6e3112",
+          "#9a4418",
+          "#c65820",
+          "#e27b46",
+          "#eaa07b",
+          "#f2c6b0",
+          "#f6eee9"
+        ]
+      },
+      "avatar-blue": {
+        "role": "tertiary",
+        "displayName": "Avatar Blue",
+        "canonical": "#5b8def",
+        "tonalRamp": [
+          "#132039",
+          "#0b2f74",
+          "#1041a3",
+          "#1454d1",
+          "#3c77ec",
+          "#749ef1",
+          "#abc5f7",
+          "#e8edf7"
+        ]
+      },
+      "avatar-violet": {
+        "role": "tertiary",
+        "displayName": "Avatar Violet",
+        "canonical": "#8b7cf6",
+        "tonalRamp": [
+          "#17123a",
+          "#160877",
+          "#1f0ba7",
+          "#270fd7",
+          "#4e37f1",
+          "#8070f5",
+          "#b3a9f9",
+          "#eae8f8"
+        ]
+      },
+      "avatar-green": {
+        "role": "tertiary",
+        "displayName": "Avatar Green",
+        "canonical": "#3fae6a",
+        "tonalRamp": [
+          "#1c3124",
+          "#225e39",
+          "#2f8350",
+          "#3da867",
+          "#62c689",
+          "#8fd6aa",
+          "#bce7cc",
+          "#ebf4ef"
+        ]
+      },
+      "avatar-rose": {
+        "role": "tertiary",
+        "displayName": "Avatar Rose",
+        "canonical": "#d9649a",
+        "tonalRamp": [
+          "#341825",
+          "#66193d",
+          "#8f2355",
+          "#b82d6d",
+          "#d5538f",
+          "#e184af",
+          "#edb5cf",
+          "#f5eaef"
+        ]
+      },
+      "text-foreground": {
+        "role": "neutral",
+        "displayName": "Foreground Fog",
+        "canonical": "#d2d4d8",
+        "tonalRamp": [
+          "#252628",
+          "#3b3e44",
+          "#535760",
+          "#6b707b",
+          "#8c919c",
+          "#adb1b8",
+          "#ced0d4",
+          "#efeff0"
+        ]
+      },
+      "text-dim": {
+        "role": "neutral",
+        "displayName": "Dim Graphite",
+        "canonical": "#8d8f93",
+        "tonalRamp": [
+          "#262627",
+          "#3e3f41",
+          "#57585c",
+          "#707276",
+          "#919397",
+          "#b0b2b5",
+          "#d0d1d2",
+          "#eff0f0"
+        ]
+      },
+      "text-muted": {
+        "role": "neutral",
+        "displayName": "Muted White",
+        "canonical": "#ffffffb3",
+        "tonalRamp": [
+          "#ffffff14",
+          "#ffffff1a",
+          "#ffffff1f",
+          "#ffffff26",
+          "#ffffff40",
+          "#ffffff66",
+          "#ffffffb3",
+          "#ffffffff"
+        ]
+      },
+      "glass-panel": {
+        "role": "neutral",
+        "displayName": "Glass Panel",
+        "canonical": "#15171d40",
+        "tonalRamp": [
+          "#15171d14",
+          "#15171d1a",
+          "#15171d1f",
+          "#15171d26",
+          "#15171d40",
+          "#15171d66",
+          "#15171db3",
+          "#15171dff"
+        ]
+      },
+      "glass-board": {
+        "role": "neutral",
+        "displayName": "Glass Board",
+        "canonical": "#15171d66",
+        "tonalRamp": [
+          "#15171d14",
+          "#15171d1a",
+          "#15171d1f",
+          "#15171d26",
+          "#15171d40",
+          "#15171d66",
+          "#15171db3",
+          "#15171dff"
+        ]
+      },
+      "terminal-frame": {
+        "role": "neutral",
+        "displayName": "Terminal Frame",
+        "canonical": "#21252bbf",
+        "tonalRamp": [
+          "#21252b14",
+          "#21252b1a",
+          "#21252b1f",
+          "#21252b26",
+          "#21252b40",
+          "#21252b66",
+          "#21252bb3",
+          "#21252bff"
+        ]
+      },
+      "popover-ink": {
+        "role": "neutral",
+        "displayName": "Popover Ink",
+        "canonical": "#1a1c22eb",
+        "tonalRamp": [
+          "#1a1c2214",
+          "#1a1c221a",
+          "#1a1c221f",
+          "#1a1c2226",
+          "#1a1c2240",
+          "#1a1c2266",
+          "#1a1c22b3",
+          "#1a1c22ff"
+        ]
+      },
+      "surface-ink": {
+        "role": "neutral",
+        "displayName": "Surface Ink",
+        "canonical": "#24272ef7",
+        "tonalRamp": [
+          "#24272e14",
+          "#24272e1a",
+          "#24272e1f",
+          "#24272e26",
+          "#24272e40",
+          "#24272e66",
+          "#24272eb3",
+          "#24272eff"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#ffffff1f",
+        "tonalRamp": [
+          "#ffffff14",
+          "#ffffff1a",
+          "#ffffff1f",
+          "#ffffff26",
+          "#ffffff40",
+          "#ffffff66",
+          "#ffffffb3",
+          "#ffffffff"
+        ]
+      },
+      "hairline-soft": {
+        "role": "neutral",
+        "displayName": "Soft Hairline",
+        "canonical": "#ffffff14",
+        "tonalRamp": [
+          "#ffffff14",
+          "#ffffff1a",
+          "#ffffff1f",
+          "#ffffff26",
+          "#ffffff40",
+          "#ffffff66",
+          "#ffffffb3",
+          "#ffffffff"
+        ]
+      },
+      "hairline-strong": {
+        "role": "neutral",
+        "displayName": "Strong Hairline",
+        "canonical": "#ffffff26",
+        "tonalRamp": [
+          "#ffffff14",
+          "#ffffff1a",
+          "#ffffff1f",
+          "#ffffff26",
+          "#ffffff40",
+          "#ffffff66",
+          "#ffffffb3",
+          "#ffffffff"
+        ]
+      },
+      "tint-hover": {
+        "role": "neutral",
+        "displayName": "Hover Tint",
+        "canonical": "#ffffff1a",
+        "tonalRamp": [
+          "#ffffff14",
+          "#ffffff1a",
+          "#ffffff1f",
+          "#ffffff26",
+          "#ffffff40",
+          "#ffffff66",
+          "#ffffffb3",
+          "#ffffffff"
+        ]
+      },
+      "tint-raised": {
+        "role": "neutral",
+        "displayName": "Raised Tint",
+        "canonical": "#ffffff1c",
+        "tonalRamp": [
+          "#ffffff14",
+          "#ffffff1a",
+          "#ffffff1f",
+          "#ffffff26",
+          "#ffffff40",
+          "#ffffff66",
+          "#ffffffb3",
+          "#ffffffff"
+        ]
+      },
+      "tint-selected": {
+        "role": "neutral",
+        "displayName": "Selected Tint",
+        "canonical": "#ffffff24",
+        "tonalRamp": [
+          "#ffffff14",
+          "#ffffff1a",
+          "#ffffff1f",
+          "#ffffff26",
+          "#ffffff40",
+          "#ffffff66",
+          "#ffffffb3",
+          "#ffffffff"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Dashboard headline numbers."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Dashboard section titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Space names, panel headers."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Card titles, file names, menu items."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Secondary lines, inputs."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Ages, counts, chips, hints."
+      }
+    },
+    "shadows": [
+      {
+        "name": "panel-lg",
+        "value": "Herdr shadow: lg",
+        "purpose": "Sidebar, board and right panel float off the wallpaper."
+      },
+      {
+        "name": "panel-md",
+        "value": "Herdr shadow: md",
+        "purpose": "Tab bar."
+      }
+    ],
+    "motion": [],
+    "breakpoints": []
+  },
+  "components": [
+    {
+      "name": "Agent Board Card",
+      "kind": "card",
+      "refersTo": "board-card",
+      "description": "One agent: space, title, program and age. Hover and selected change the tint.",
+      "html": "<div class=\"ds-card\"><div class=\"ds-card-row\"><span class=\"ds-avatar\">H</span><span class=\"ds-space\">herdr</span><span class=\"ds-chip\">1.2</span></div><div class=\"ds-card-title\">Fix sidebar fold animation</div><div class=\"ds-card-meta\">Claude Code · 4m</div></div>",
+      "css": ".ds-card{font-family:'MesloLGM Nerd Font Mono',monospace;width:260px;height:88px;box-sizing:border-box;padding:9px 11px;border-radius:10px;border:1px solid #ffffff1f;background:#ffffff1c;color:#d2d4d8;display:flex;flex-direction:column;gap:4px;cursor:pointer}.ds-card:hover{background:#ffffff1a}.ds-card-row{display:flex;gap:7px;align-items:center;height:18px;font-size:12.5px;font-weight:500}.ds-avatar{width:16px;height:16px;border-radius:5px;background:#22a99a;color:#fff;font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center}.ds-space{flex:1}.ds-chip{height:18px;padding:0 6px;border-radius:5px;background:#ffffff1a;color:#8d8f93;font-size:10.5px;display:flex;align-items:center}.ds-card-title{font-size:13px;height:18px}.ds-card-meta{font-size:11px;color:#8d8f93;height:18px}"
+    },
+    {
+      "name": "Icon Button",
+      "kind": "button",
+      "refersTo": "icon-button",
+      "description": "24px monochrome control: dim at rest, tinted and bright on hover.",
+      "html": "<button class=\"ds-icon-btn\" aria-label=\"More\">+</button>",
+      "css": ".ds-icon-btn{font-family:'MesloLGM Nerd Font Mono',monospace;width:24px;height:24px;border:none;border-radius:7px;background:transparent;color:#8d8f93;font-size:12px;cursor:pointer}.ds-icon-btn:hover{background:#ffffff1a;color:#d2d4d8}.ds-icon-btn:focus-visible{outline:1.5px solid #a7e085;outline-offset:1px}"
+    },
+    {
+      "name": "Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "18px fact tag such as a machine name or pane address.",
+      "html": "<span class=\"ds-chip-solo\">macbook</span>",
+      "css": ".ds-chip-solo{font-family:'MesloLGM Nerd Font Mono',monospace;display:inline-flex;align-items:center;height:18px;padding:0 6px;border-radius:5px;background:#ffffff1a;color:#ffffffb3;font-size:10.5px}"
+    },
+    {
+      "name": "Filter Input",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "28px filter field with hover-tint fill and hairline border.",
+      "html": "<input class=\"ds-input\" placeholder=\"Filter files\" />",
+      "css": ".ds-input{font-family:'MesloLGM Nerd Font Mono',monospace;height:28px;box-sizing:border-box;padding:0 8px;width:220px;border-radius:8px;border:1px solid #ffffff1f;background:#ffffff1a;color:#d2d4d8;font-size:12.5px}.ds-input::placeholder{color:#8d8f93}.ds-input:focus-visible{outline:1.5px solid #a7e085;outline-offset:1px}"
+    },
+    {
+      "name": "Tree Row",
+      "kind": "nav",
+      "refersTo": "tree-row",
+      "description": "File row: chevron, monochrome icon, name colored by git state.",
+      "html": "<div class=\"ds-row\"><span class=\"ds-chev\">›</span><span class=\"ds-ico\">▫</span><span class=\"ds-name\">main.js</span></div>",
+      "css": ".ds-row{font-family:'MesloLGM Nerd Font Mono',monospace;display:flex;align-items:center;gap:6px;height:26px;padding:0 8px;border-radius:8px;font-size:13px;color:#e8c46a;width:240px;cursor:pointer}.ds-row:hover{background:#ffffff1a}.ds-chev{width:12px;color:#8d8f93}.ds-ico{color:#ffffffb3}.ds-name{flex:1}"
+    },
+    {
+      "name": "Usage Bar",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Pill gauge on an 18% tint of its own color; green, yellow, red by level.",
+      "html": "<div class=\"ds-bar\"><div class=\"ds-bar-fill\"></div></div>",
+      "css": ".ds-bar{width:200px;height:6px;border-radius:3px;background:#3fae6a2e;overflow:hidden}.ds-bar-fill{width:42%;height:100%;border-radius:3px;background:#3fae6a}"
+    },
+    {
+      "name": "Glass Panel",
+      "kind": "card",
+      "refersTo": "panel-glass",
+      "description": "The 16px floating glass card that holds every pane.",
+      "html": "<div class=\"ds-panel\"><div class=\"ds-panel-head\">Files</div></div>",
+      "css": ".ds-panel{font-family:'MesloLGM Nerd Font Mono',monospace;width:260px;height:120px;border-radius:16px;border:1px solid #ffffff1f;background:#15171d40;box-shadow:0 10px 30px #00000059;color:#d2d4d8;backdrop-filter:blur(12px)}.ds-panel-head{height:42px;padding:0 14px;display:flex;align-items:center;border-bottom:1px solid #ffffff1f;font-size:12px;color:#8d8f93}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Frosted Control Room",
+    "overview": "A wallpaper shows through floating panes of dark, translucent glass, and each pane watches something: the spaces and agents in the sidebar, the board of who needs you, the files and usage on the right. It is a control room for many agents at once: dense, calm, and lit only where something needs a person. The terminal stays the star; everything else recedes.\n\nThe system extends herdr-glass and never replaces it. Chrome is monochrome and shape-only; text color does the talking (dim by default, bright on hover, a faint lighter tint when selected). Color is reserved for meaning: agent status, git state on a filename, and usage level. Panels are generous and soft (16px corners, 10px gutters) while the items inside them stay compact and quiet.",
+    "keyCharacteristics": [
+      "Floating glass cards over a full-window wallpaper, separated by 10px gutters.",
+      "Monochrome shape-only icons; no badges, letters or dots for state that a text color can carry.",
+      "One monospace face (MesloLGM Nerd Font Mono) at small sizes, 11 to 13px inside panels.",
+      "Status-first: the Needs you column and a blocked card's tinted border are the loudest things on screen.",
+      "Colors resolve from Herdr's theme at runtime; the layout pins the glass palette."
+    ],
+    "rules": [
+      {
+        "name": "The Text-Color Rule",
+        "body": "State is shown by text color, not by badges, letters or dots. A modified file is a yellow name; it never gets an \"M\".",
+        "section": "colors"
+      },
+      {
+        "name": "The Rare Accent Rule",
+        "body": "Soft Lime appears only as a focus ring. Everything else that needs to stand out uses status color, and only when a status exists.",
+        "section": "colors"
+      },
+      {
+        "name": "The Brightness-Is-Rank Rule",
+        "body": "Rank is foreground, muted, dim, in that order. Do not add weight or size to rank something; add brightness.",
+        "section": "typography"
+      },
+      {
+        "name": "The Shadows-Only-On-Panels Rule",
+        "body": "Items inside a panel never get their own shadow; they respond with a tint change. Shadows belong to the 16px glass cards.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep chrome monochrome: dim at rest, foreground on hover, a faint tint when selected.",
+      "**Do** show git state only as filename color and agent state only as column placement and a status tint.",
+      "**Do** read colors from Herdr's `theme()` tokens so the layout follows the user's theme; pin hex values only in the layout palette.",
+      "**Do** use the step-down radius scale (16, 12, 10, 8, 6 to 7, 4 to 5) and 10px gutters between glass cards.",
+      "**Do** design for wallpaper variability: fills stay translucent and borders stay hairline white-alpha."
+    ],
+    "donts": [
+      "**Don't** replace the herdr-glass language when taking inspiration from other repos; inspiration informs, it does not restyle.",
+      "**Don't** use colorful or Material-style file icons; icons are shape-only.",
+      "**Don't** add letters, badges or dots to rows for state a text color can carry.",
+      "**Don't** give items inside a panel their own shadow, or introduce a second typeface.",
+      "**Don't** use Soft Lime for anything but the focus ring."
+    ]
+  }
+}
