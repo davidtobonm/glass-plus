@@ -10,8 +10,8 @@ Parts derived from Herdr Glass (https://github.com/noah4520/herdr-glass), Copyri
 from the Herdr app (https://github.com/herdrdev/herdr-app), Apache License 2.0
 (licenses/Herdr-Apache-2.0.txt):
 
-- layouts/herdr-glass-plus.json, cloned from Herdr Glass's `herdr-glass` layout (0.1.1,
-  itself from Herdr's `main` layout 0.1.18): adds the Board, Files and Usage tabs, the
+- layouts/herdr-glass-plus.json, cloned from Herdr Glass's `herdr-glass` layout (Herdr
+  0.1.18; itself from Herdr's `main` layout): adds the Board, Files and Usage tabs, the
   editor pane and the usage panel, and uses glass-plus-sidebar for the lists.
 - mods/glass-plus-tabs, cloned from `herdr-glass-tabs` (from Herdr's `tabs` 0.1.18):
   Board, Files, Changes and Usage buttons.
