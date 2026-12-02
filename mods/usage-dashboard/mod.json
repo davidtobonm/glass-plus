@@ -1,0 +1,6 @@
+{
+  "place": "none",
+  "title": "Usage",
+  "overlay": { "kind": "dialog", "width": 0.9, "height": 0.9 },
+  "palette": [{ "title": "Usage dashboard", "command": "mod.open", "args": { "name": "usage-dashboard" }, "words": "tokens cost limits subscription" }]
+}

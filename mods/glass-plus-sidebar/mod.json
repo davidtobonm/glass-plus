@@ -1,0 +1,15 @@
+{
+  "$schema": "./mod.schema.json",
+  "version": "3.10.0",
+  "place": "none",
+  "title": "Better Sidebar",
+  "settings": {
+    "pull_request_status": false,
+    "combined": false,
+    "agent_name": "title"
+  },
+  "cloned_from": {
+    "name": "better-sidebar",
+    "version": "0.1.18"
+  }
+}

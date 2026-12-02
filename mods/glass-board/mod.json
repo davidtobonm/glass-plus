@@ -1,0 +1,7 @@
+{
+  "place": "none",
+  "title": "Agent board",
+  "palette": [
+    { "title": "Agent board", "command": "layout.select", "args": { "stack": "center", "child": "board-h" }, "words": "agents kanban columns board" }
+  ]
+}

@@ -1,0 +1,9 @@
+# Herdr writes these into each mod folder; they are not ours
+gpui-kit.d.ts
+jsconfig.json
+.DS_Store
+
+# Local, per-machine settings
+.claude/settings.local.json
+.impeccable/*.local.json
+.impeccable/*cache*.json
