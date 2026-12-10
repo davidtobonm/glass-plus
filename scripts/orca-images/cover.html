@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Glass Plus cover</title>
+<!-- Cover for the Orca plugin page (1600×1000), also shown about 260px wide on plugin cards. Colors are the theme's own tokens; all content is made up. No caption: Orca prints the name under it. -->
+<style>
+  :root {
+    --bg: #1c2320; --editor: #1a211d; --tab-bar: #1a201c; --tab-active: #2e3832;
+    --sidebar: #1e2622; --fg: #d2d4d8; --fg-bright: #e6e8eb; --muted: #9aa0a9;
+    --border: #ffffff1f; --divider: #ffffff14; --primary: #a7e085; --accent: #384a32;
+    --card-tint: #a7e08512; --card-border: #a7e08599;
+    --t-fg: #e3e5e8; --t-dim: #8a918c; --t-red: #d97474; --t-green: #b5bd68; --t-yellow: #f0c674;
+    --t-blue: #81a2be; --t-magenta: #b294bb; --t-cyan: #8abeb7;
+    --sans: -apple-system, "SF Pro Text", "Helvetica Neue", sans-serif;
+    --mono: "SF Mono", ui-monospace, Menlo, monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1600px; height: 1000px; overflow: hidden; }
+  body {
+    font-family: var(--sans); color: var(--fg);
+    background:
+      radial-gradient(900px 600px at 18% 8%, #a7e0851c, transparent 70%),
+      radial-gradient(800px 700px at 92% 100%, #8abeb714, transparent 70%),
+      linear-gradient(160deg, #141a16, #0f1411);
+    position: relative;
+  }
+  .window {
+    /* Zoomed so the plugin card (about 260px wide) still shows the sidebar mark and the panes. */
+    position: absolute; left: 96px; top: 168px; transform: scale(1.8); transform-origin: top left;
+    width: 1480px; height: 880px;
+    background: var(--bg); border: 1px solid var(--border); border-radius: 14px;
+    box-shadow: 0 40px 120px #00000099, 0 0 0 1px #00000066;
+    display: grid; grid-template-columns: 290px 1fr 250px; grid-template-rows: 40px 1fr 28px;
+    overflow: hidden; font-size: 13px;
+  }
+  /* title bar + tab strip */
+  .titlebar { grid-column: 1; background: var(--sidebar); display: flex; align-items: center; gap: 8px; padding: 0 16px; }
+  .dot { width: 12px; height: 12px; border-radius: 50%; }
+  .appname { margin-left: 10px; font-weight: 600; color: var(--fg-bright); }
+  .tabs { grid-column: 2 / 4; background: var(--tab-bar); display: flex; align-items: center; gap: 6px; padding: 0 8px; }
+  .tab { height: 28px; padding: 0 14px; border-radius: 7px; display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 12.5px; }
+  .tab.active { background: var(--tab-active); color: #f2f3f5; }
+  /* left sidebar */
+  .left { grid-row: 2; background: var(--sidebar); padding: 10px; display: flex; flex-direction: column; gap: 4px; }
+  .search { height: 32px; border-radius: 8px; background: #ffffff0d; display: flex; align-items: center; padding: 0 10px; color: var(--muted); gap: 8px; margin-bottom: 8px; }
+  .label { font-size: 12px; color: var(--muted); padding: 10px 6px 6px; }
+  .project { display: flex; align-items: center; gap: 8px; padding: 4px 6px; font-weight: 600; color: var(--fg-bright); }
+  .pbadge { width: 16px; height: 16px; border-radius: 4px; background: linear-gradient(135deg, #81a2be, #b294bb); }
+  .card { margin: 6px 0 4px; border: 1px solid var(--card-border); background: var(--card-tint); border-radius: 10px; padding: 8px; }
+  .card .name { display: flex; justify-content: space-between; color: var(--fg-bright); font-weight: 500; padding: 2px 4px 8px; }
+  .row { display: flex; align-items: center; gap: 8px; padding: 6px 6px; border-radius: 7px; font-size: 12px; color: #e6e8ebcc; }
+  .row.sel { background: var(--accent); color: #f6f7f8; }
+  .row .t { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .row.sel .t { color: #f6f7f8; }
+  .ring { width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid var(--t-green); flex: none; }
+  .ring.busy { border-color: var(--t-yellow); border-style: dashed; }
+  .wt { display: flex; align-items: center; justify-content: space-between; padding: 10px 6px; color: var(--fg-bright); font-weight: 500; }
+  .needs { font-size: 11px; color: #1c2320; background: var(--t-yellow); border-radius: 5px; padding: 1px 6px; font-weight: 600; }
+  .wt .t { color: var(--muted); font-size: 11px; font-weight: 400; }
+  /* panes */
+  .panes { grid-row: 2; grid-column: 2; background: var(--tab-bar); padding: 0 6px 6px; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 6px; }
+  .pane { background: var(--editor); border-radius: 8px; border: 1px solid #ffffff10; overflow: hidden; display: flex; flex-direction: column; }
+  .pane.dim { opacity: .82; }
+  .ptitle { height: 26px; display: flex; align-items: center; gap: 8px; padding: 0 10px; font-size: 11px; color: #ffffff94; }
+  .term { font-family: var(--mono); font-size: 12.5px; line-height: 1.62; padding: 8px 14px; color: var(--t-fg); white-space: pre; }
+  .dim-t { color: var(--t-dim); } .g { color: var(--t-green); } .r { color: var(--t-red); } .y { color: var(--t-yellow); }
+  .b { color: var(--t-blue); } .m { color: var(--t-magenta); } .c { color: var(--t-cyan); } .bold { font-weight: 700; }
+  .add, .del { display: inline-block; width: 100%; padding: 0 8px; border-radius: 4px; } .add { background: #b5bd681f; } .del { background: #d974741f; }
+  .prompt { margin-top: auto; border-top: 1px solid var(--divider); padding: 10px 14px; font-family: var(--mono); font-size: 12.5px; color: var(--t-fg); }
+  .cursor { display: inline-block; width: 8px; height: 15px; background: var(--t-fg); vertical-align: -3px; }
+  /* right explorer */
+  .right { grid-row: 2; grid-column: 3; background: var(--sidebar); padding: 12px 10px; font-size: 12.5px; }
+  .right .head { color: var(--fg-bright); font-weight: 500; padding: 0 4px 10px; }
+  .f { display: flex; align-items: center; gap: 8px; padding: 4px 6px; color: var(--fg); border-radius: 6px; }
+  .f svg { width: 14px; height: 14px; flex: none; }
+  .f .s { margin-left: auto; font-size: 11px; }
+  .f.mod { color: var(--t-yellow); } .f.new { color: var(--t-cyan); } .f.ign { color: #7a7f86; font-style: italic; }
+  .f.sel { background: #343f38; }
+  /* status bar */
+  .status { grid-column: 1 / 4; background: var(--sidebar); border-top: 1px solid var(--divider); display: flex; align-items: center; gap: 14px; padding: 0 14px; font-size: 11.5px; color: var(--muted); }
+  .bar { width: 46px; height: 5px; border-radius: 3px; background: #ffffff1a; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--primary); }
+</style>
+</head>
+<body>
+<div class="window">
+  <div class="titlebar">
+    <span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span><span class="dot" style="background:#28c840"></span>
+    <span class="appname">Orca</span>
+  </div>
+  <div class="tabs">
+    <div class="tab active"><span class="ring"></span>checkout · payment retries</div>
+    <div class="tab">web</div>
+    <div class="tab">README.md</div>
+  </div>
+
+  <aside class="left">
+    <div class="search">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#9aa0a9" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Search
+    </div>
+    <div class="label">Projects</div>
+    <div class="project"><span class="pbadge"></span>acme-shop</div>
+    <div class="card">
+      <div class="name"><span>checkout</span><span class="t" style="color:#9aa0a9;font-weight:400;font-size:11px">now</span></div>
+      <div class="row sel"><span class="ring" style="border-color:#f6f7f8"></span>Claude · add payment retries<span class="t">now</span></div>
+      <div class="row"><span class="ring busy"></span>Codex · fix flaky cart test<span class="t">4m</span></div>
+      <div class="row"><span class="ring"></span>Gemini · review API docs<span class="t">12m</span></div>
+    </div>
+    <div class="wt"><span>login-redirect</span><span class="needs">Needs you</span></div>
+    <div class="wt"><span>search-filters</span><span class="t">1h</span></div>
+    <div class="wt"><span>main</span><span class="t">3h</span></div>
+    <div class="label" style="margin-top:8px">Recent</div>
+    <div class="wt"><span>dark-mode</span><span class="t">1d</span></div>
+  </aside>
+
+  <main class="panes">
+    <section class="pane">
+      <div class="ptitle"><span class="ring" style="width:8px;height:8px"></span>Claude · add payment retries</div>
+      <div class="term"><span class="dim-t">&gt;</span> add retries with backoff to the payment client
+
+<span class="g">●</span> <span class="bold">Update</span>(<span class="b">src/payments/client.ts</span>)
+  <span class="del"><span class="r">- const res = await charge(order)</span></span>
+  <span class="add"><span class="g">+ const res = await withRetry(() =&gt; charge(order), {</span></span>
+  <span class="add"><span class="g">+   attempts: 3, backoffMs: 200, on: isTimeout,</span></span>
+  <span class="add"><span class="g">+ })</span></span>
+
+<span class="g">●</span> <span class="bold">Bash</span>(npm test payments)
+  <span class="dim-t">⎿</span>  <span class="g">✓</span> 14 passed <span class="dim-t">· 1.8s</span>
+
+<span class="g">●</span> Done. Only timeouts are retried, so a declined
+  card still fails right away.</div>
+      <div class="prompt"><span class="dim-t">&gt;</span> <span class="cursor"></span></div>
+    </section>
+    <section class="pane dim">
+      <div class="ptitle"><span class="ring" style="width:8px;height:8px"></span>zsh · checkout</div>
+      <div class="term"><span class="c">~/acme-shop</span> <span class="m">checkout</span> <span class="dim-t">❯</span> npm test
+
+ <span class="g bold">✓</span> src/cart/totals.test.ts <span class="dim-t">(18 tests)</span>
+ <span class="g bold">✓</span> src/cart/coupons.test.ts <span class="dim-t">(9 tests)</span>
+ <span class="g bold">✓</span> src/payments/client.test.ts <span class="dim-t">(14 tests)</span>
+ <span class="g bold">✓</span> src/search/filters.test.ts <span class="dim-t">(22 tests)</span>
+ <span class="y bold">!</span> src/cart/sync.test.ts <span class="y">1 slow</span> <span class="dim-t">(812ms)</span>
+
+ <span class="bold">Test Files</span>  <span class="g">5 passed</span> <span class="dim-t">(5)</span>
+      <span class="bold">Tests</span>  <span class="g">71 passed</span> <span class="dim-t">(71)</span>
+
+<span class="c">~/acme-shop</span> <span class="m">checkout</span> <span class="dim-t">❯</span> git status --short
+ <span class="y">M</span> src/payments/client.ts
+<span class="r">??</span> src/payments/retry.ts</div>
+    </section>
+    <section class="pane dim">
+      <div class="ptitle"><span class="ring busy" style="width:8px;height:8px"></span>Codex · fix flaky cart test</div>
+      <div class="term"><span class="dim-t">&gt;</span> the cart sync test fails about 1 run in 10
+
+<span class="b">•</span> The test waits a fixed 50ms for the sync
+  queue. On a busy machine the queue is slower.
+
+<span class="b">•</span> <span class="bold">Edited</span> <span class="b">src/cart/sync.test.ts</span> <span class="g">+4</span> <span class="r">-2</span>
+  waits for the queue to drain instead
+
+<span class="b">•</span> Running the test 50 times in a row…
+  <span class="g">50 passed</span> <span class="dim-t">· 0 failed</span>
+
+<span class="y">◦</span> <span class="dim-t">Working (1m 12s · esc to interrupt)</span></div>
+    </section>
+    <section class="pane dim">
+      <div class="ptitle"><span class="ring" style="width:8px;height:8px"></span>Gemini · review API docs</div>
+      <div class="term"><span class="dim-t">&gt;</span> check docs/api.md against the routes
+
+<span class="m">✦</span> Two routes are missing from the docs:
+
+  <span class="g">GET</span>  <span class="b">/orders/:id/receipt</span>
+  <span class="y">POST</span> <span class="b">/cart/:id/coupons</span>
+
+<span class="m">✦</span> And one is documented but gone:
+
+  <span class="r">DELETE</span> <span class="b">/cart/:id/items</span>  <span class="dim-t">removed in v2.3</span>
+
+<span class="m">✦</span> Want me to update docs/api.md?</div>
+    </section>
+  </main>
+
+  <aside class="right">
+    <div class="head">acme-shop</div>
+    <div class="f"><svg viewBox="0 0 24 24" fill="none" stroke="#9aa0a9" stroke-width="2" stroke-linejoin="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg>.github</div>
+    <div class="f"><svg viewBox="0 0 24 24" fill="none" stroke="#9aa0a9" stroke-width="2" stroke-linejoin="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg>docs</div>
+    <div class="f mod"><svg viewBox="0 0 24 24" fill="none" stroke="#9aa0a9" stroke-width="2" stroke-linejoin="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg>src<span class="s">●</span></div>
+    <div class="f" style="padding-left:24px"><svg viewBox="0 0 24 24" fill="none" stroke="#9aa0a9" stroke-width="2" stroke-linejoin="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg>cart</div>
+    <div class="f mod" style="padding-left:24px"><svg viewBox="0 0 24 24" fill="none" stroke="#9aa0a9" stroke-width="2" stroke-linejoin="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg>payments<span class="s">●</span></div>
+    <div class="f mod sel" style="padding-left:42px"><svg viewBox="0 0 24 24" fill="none" stroke="#9aa0a9" stroke-width="2" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/></svg>client.ts<span class="s">M</span></div>
+    <div class="f new" style="padding-left:42px"><svg viewBox="0 0 24 24" fill="none" stroke="#9aa0a9" stroke-width="2" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/></svg>retry.ts<span class="s">U</span></div>
+    <div class="f" style="padding-left:24px"><svg viewBox="0 0 24 24" fill="none" stroke="#9aa0a9" stroke-width="2" stroke-linejoin="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg>search</div>
+    <div class="f ign"><svg viewBox="0 0 24 24" fill="none" stroke="#7a7f86" stroke-width="2" stroke-linejoin="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg>node_modules</div>
+    <div class="f"><svg viewBox="0 0 24 24" fill="none" stroke="#9aa0a9" stroke-width="2" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/></svg>package.json</div>
+    <div class="f"><svg viewBox="0 0 24 24" fill="none" stroke="#9aa0a9" stroke-width="2" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/></svg>README.md</div>
+    <div class="f"><svg viewBox="0 0 24 24" fill="none" stroke="#9aa0a9" stroke-width="2" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/></svg>tsconfig.json</div>
+  </aside>
+
+  <footer class="status">
+    <span>Used</span><span class="bar"><i style="width:42%"></i></span><span>42% 2h 10m · 18% 5d 4h</span>
+    <span style="margin-left:auto">3 agents</span>
+  </footer>
+</div>
+</body>
+</html>
