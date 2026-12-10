@@ -19,7 +19,7 @@ scripts/sync.sh                 copies the repo into the Herdr home
 scripts/demo/                   screenshots with made-up data
 ```
 
-The same look for Orca is the theme plugin [orca-glass-plus](https://github.com/davidtobonm/orca-glass-plus).
+For Orca, the theme plugin [Forest Plus](https://github.com/davidtobonm/orca-forest-plus) grew out of this layout.
 
 ## Mods
 
