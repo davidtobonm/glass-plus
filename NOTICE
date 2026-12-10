@@ -16,7 +16,6 @@ from the Herdr app (https://github.com/herdrdev/herdr-app), Apache License 2.0
 - mods/glass-plus-tabs, cloned from `herdr-glass-tabs` (from Herdr's `tabs` 0.1.18):
   Board, Files, Changes and Usage buttons.
 - mods/glass-agent-head draws its header like `herdr-glass-pane` (from Herdr's `pane`).
-- orca-glass-plus's colors follow Herdr Glass's accent and its terminal palette.
 
 Parts derived from the Herdr app (https://github.com/herdrdev/herdr-app, defaults/),
 Apache License 2.0 (licenses/Herdr-Apache-2.0.txt):

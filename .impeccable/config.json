@@ -9,52 +9,6 @@
   "detector": {
     "ignoreRules": [],
     "ignoreFiles": [],
-    "ignoreValues": [
-      {
-        "rule": "tiny-text",
-        "value": "*",
-        "files": [
-          "scripts/orca-images/cover.html"
-        ],
-        "createdAt": "2026-12-10T06:55:17.276Z",
-        "reason": "Claude: the cover depicts Orca's real UI at true scale; Orca's pane titles are 11px"
-      },
-      {
-        "rule": "low-contrast",
-        "value": "*",
-        "files": [
-          "scripts/orca-images/cover.html"
-        ],
-        "createdAt": "2026-12-10T06:55:17.292Z",
-        "reason": "Claude: mirrors Orca's ignored-file gray (#7a7f86, 3.8:1, above Orca's 3:1 rule) in a picture of the UI"
-      },
-      {
-        "rule": "design-system-font",
-        "value": "sf pro text",
-        "files": [
-          "scripts/orca-images/cover.html"
-        ],
-        "createdAt": "2026-12-10T06:55:17.309Z",
-        "reason": "Claude: Orca's own UI font in the Orca plugin cover; DESIGN.md covers the Herdr layout"
-      },
-      {
-        "rule": "design-system-font",
-        "value": "sf mono",
-        "files": [
-          "scripts/orca-images/cover.html"
-        ],
-        "createdAt": "2026-12-10T06:55:17.327Z",
-        "reason": "Claude: the user's Orca terminal font (Settings shows SF Mono) in the Orca plugin cover"
-      },
-      {
-        "rule": "cramped-padding",
-        "value": "*",
-        "files": [
-          "scripts/orca-images/cover.html"
-        ],
-        "createdAt": "2026-12-10T07:03:45.154Z",
-        "reason": "Claude: diff-line highlights already have 8px inline padding (the rule's minimum); the render shows the text inset, so the remaining flag is a false positive"
-      }
-    ]
+    "ignoreValues": []
   }
 }

@@ -17,10 +17,9 @@ layouts/herdr-glass-plus.json   the layout
 mods/<name>/                    the mods this layout owns
 scripts/sync.sh                 copies the repo into the Herdr home
 scripts/demo/                   screenshots with made-up data
-orca-glass-plus/                the same look for Orca, as an Orca theme plugin
 ```
 
-For Orca, see [orca-glass-plus/README.md](orca-glass-plus/README.md).
+The same look for Orca is the theme plugin [orca-glass-plus](https://github.com/davidtobonm/orca-glass-plus).
 
 ## Mods
 
